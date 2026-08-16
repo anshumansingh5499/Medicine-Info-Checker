@@ -1,5 +1,5 @@
 import ThemeToggle from './ThemeToggle'
-import logo from '../assets/image.png'
+import logo from '../assets/icon.png'
 interface HeaderProps {
   theme: 'light' | 'dark'
   onToggleTheme: () => void
@@ -13,11 +13,11 @@ export default function Header({ theme, onToggleTheme }: HeaderProps) {
          <img
   src={logo}
   alt="Dosage"
-  className="h-22 w-20 rounded-lg object-cover"
+  className="h-12 w-12 rounded-lg object-cover"
 />
           <div>
             {/* <span className="font-display text-xl font-medium text-ink dark:text-white">Dosage</span> */}
-            <p className="font-body text-[18px] text-ink/50 dark:text-white/40">
+            <p className="font-body text-[14px] text-ink/50 dark:text-white/40">
               FDA-sourced medicine intelligence
             </p>
           </div>
